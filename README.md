@@ -31,7 +31,7 @@ They run on my website, with no sign-up.
 
 ## Code
 
-- [AEM-Edge-Delivery](https://github.com/asapaman/AEM-Edge-Delivery): a portfolio built with Edge Delivery Services
+- [AEM-EDS](https://github.com/asapaman/AEM-EDS): my Edge Delivery Services project, built with Document Authoring ([live site](https://main--aem-eds--asapaman.aem.live/))
 - [AEM-Interview-Prep](https://github.com/asapaman/AEM-Interview-Prep): a 30-day AEM interview plan
 
 ## What I work with
