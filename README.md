@@ -36,9 +36,9 @@ They run on my website, with no sign-up.
 
 ## What I work with
 
-- **AEM:** Cloud Service, Edge Delivery Services, Sling Models, OSGi, HTL, Core Components, Dispatcher, Content Fragments and GraphQL
-- **Backend:** Java, Spring Boot, REST APIs, Maven, SQL
-- **Frontend:** Next.js, React, TypeScript, JavaScript, HTML, CSS
+- **AEM:** Cloud Service, Edge Delivery Services, Sling Models, OSGi, HTL, Core Components, Dispatcher and Content Fragments
+- **Backend:** Java, REST APIs, Maven, SQL
+- **Frontend:** JavaScript, HTML, CSS
 
 ## Work with me
 
