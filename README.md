@@ -31,7 +31,6 @@ They run on my website, with no sign-up.
 
 ## Code
 
-- [bookshelf-api-samples](https://github.com/asapaman/bookshelf-api-samples): Spring Boot, Postman, AEM as a Cloud Service and headless Next.js samples from my blog
 - [AEM-Edge-Delivery](https://github.com/asapaman/AEM-Edge-Delivery): a portfolio built with Edge Delivery Services
 - [AEM-Interview-Prep](https://github.com/asapaman/AEM-Interview-Prep): a 30-day AEM interview plan
 
