@@ -2,7 +2,7 @@
 
 **Software Developer & AEM Expert** from Pune, India, with 5 years of experience.
 
-I build enterprise sites on Adobe Experience Manager with Java, Apache Sling and OSGi, and full web apps with Next.js, React and TypeScript.
+I build enterprise sites on Adobe Experience Manager with Java, Apache Sling and OSGi, and full web apps.
 
 **[Website](https://www.kumaraman.in)** · **[Blog](https://www.kumaraman.in/blog)** · **[Free tools](https://www.kumaraman.in/tools)** · **[LinkedIn](https://www.linkedin.com/in/asapaman/)** · **[LeetCode](https://leetcode.com/asapaman/)** · **[Email](mailto:asapaman@gmail.com)**
 
